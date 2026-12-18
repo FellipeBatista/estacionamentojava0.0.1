@@ -1,0 +1,26 @@
+Requisitos do Sistema – Simulador de Estacionamento
+1. Requisitos Funcionais (RF)
+
+RF 001: Ao iniciar o programa, o sistema deverá registrar automaticamente a entrada do usuário no estacionamento, considerando o início da execução como horário de entrada.
+RF 002: O sistema deverá permitir visualizar o horário de entrada no estacionamento.
+RF 003: O sistema deverá permitir visualizar o horário atual.
+RF 004: O sistema deverá permitir visualizar o horário previsto de saída.
+RF 005: O sistema deverá permitir realizar o pagamento do estacionamento, disponibilizando as opções de Pix e cartão de crédito.
+RF 006: O sistema deverá permitir encerrar a sessão do estacionamento, verificando se o usuário está autorizado a sair.
+RF 007: O sistema deverá permitir visualizar todos os comprovantes de pagamento realizados durante a execução.
+
+2. Requisitos Não Funcionais (RNF)
+
+RNF 001 – Portabilidade: O programa deverá ser executável em diferentes sistemas operacionais que possuam um ambiente Java compatível.
+RNF 002 – Manutenibilidade: O código deverá possuir uma estrutura organizada e de fácil modificação, permitindo adicionar novas funcionalidades e corrigir possíveis erros.
+RNF 003 – Usabilidade: O programa deverá apresentar opções claras e simples de utilizar, facilitando a interação do usuário com o sistema.
+
+3. Regras de Negócio (RN)
+
+RN 001: O usuário terá 15 minutos, a partir do horário de entrada, para sair do estacionamento sem realizar pagamento.
+RN 002: Não será permitido realizar o pagamento antes do término do período de tolerância.
+RN 003: Cada pagamento concederá duas horas adicionais de permanência no estacionamento.
+RN 004: O novo horário previsto de saída deverá ser calculado com base no horário em que o pagamento foi realizado, acrescido de duas horas.
+RN 005: O novo horário previsto de saída deverá substituir o horário anteriormente estabelecido.
+RN 006: Ao encerrar a sessão do estacionamento, a execução do programa deverá ser finalizada.
+
